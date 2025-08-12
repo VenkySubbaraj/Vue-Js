@@ -8,14 +8,14 @@ import  { createRouter, createWebHistory } from "vue-router";
 
 const routes = [
     {
-        name: "Home",
+        name: "Login",
         path: '/',
-        component: HelloWorld
+        component: LoginForm
     },
     {
-        name: "Login",
-        path: '/login',
-        component: LoginForm
+        name: "Home",
+        path: '/home',
+        component: HelloWorld
     },
     {
         name: "SignUp",
